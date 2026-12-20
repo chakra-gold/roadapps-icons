@@ -1,5 +1,24 @@
 # RoadApps icons
 
+Icon font with 100 icons (Raj Icons) packaged for Bower: font files in `fonts/` (EOT, SVG, TTF, WOFF), the `raj-icon-*` classes in `css/raj-icons.css` and a preview page in `doc.html`.
+
+## Recap (2014)
+
+- **Mar 13, 2014**: published in five commits: font files, CSS, documentation page and `bower.json`; then README updates and a `bower.json` change that also removed `logo.png`.
+- Inactive: no commits since March 13, 2014. `bower.json` is at 1.0.1 and has no tags.
+
+## Contents
+
+| Path | What it is |
+|---|---|
+| `fonts/` | the `roadapps-icons` font in EOT, SVG, TTF and WOFF |
+| `css/raj-icons.css` | `.raj-icon` base class and one `.raj-icon-*` class per icon |
+| `doc.html` + `doc.css` | preview page with every icon and its class name |
+
+To preview without Bower, open `doc.html` in a browser.
+
+## Icons
+
 ### Using with bower:
 ```bash
 $ sudo npm -g i bower
